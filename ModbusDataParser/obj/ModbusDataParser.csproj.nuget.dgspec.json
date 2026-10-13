@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\_Work\\VSCode\\ModbusDataParser\\ModbusDataParser\\ModbusDataParser.csproj": {}
+    "C:\\VSCode\\Modbus\\ModbusDataParser\\ModbusDataParser.csproj": {}
   },
   "projects": {
-    "C:\\_Work\\VSCode\\ModbusDataParser\\ModbusDataParser\\ModbusDataParser.csproj": {
+    "C:\\VSCode\\Modbus\\ModbusDataParser\\ModbusDataParser.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\_Work\\VSCode\\ModbusDataParser\\ModbusDataParser\\ModbusDataParser.csproj",
+        "projectUniqueName": "C:\\VSCode\\Modbus\\ModbusDataParser\\ModbusDataParser.csproj",
         "projectName": "ModbusDataParser",
-        "projectPath": "C:\\_Work\\VSCode\\ModbusDataParser\\ModbusDataParser\\ModbusDataParser.csproj",
+        "projectPath": "C:\\VSCode\\Modbus\\ModbusDataParser\\ModbusDataParser.csproj",
         "packagesPath": "C:\\Users\\Reshetov\\.nuget\\packages\\",
-        "outputPath": "C:\\_Work\\VSCode\\ModbusDataParser\\ModbusDataParser\\obj\\",
+        "outputPath": "C:\\VSCode\\Modbus\\ModbusDataParser\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Reshetov\\AppData\\Roaming\\NuGet\\NuGet.Config"

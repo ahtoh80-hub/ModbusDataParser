@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/K1bnoGgUWM=",
+  "dgSpecHash": "n265ecYLYkk=",
   "success": true,
-  "projectFilePath": "C:\\_Work\\VSCode\\ModbusDataParser\\ModbusDataParser\\ModbusDataParser.csproj",
+  "projectFilePath": "C:\\VSCode\\Modbus\\ModbusDataParser\\ModbusDataParser.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Reshetov\\.nuget\\packages\\epplus\\7.1.2\\epplus.7.1.2.nupkg.sha512",
     "C:\\Users\\Reshetov\\.nuget\\packages\\epplus.interfaces\\6.1.1\\epplus.interfaces.6.1.1.nupkg.sha512",
