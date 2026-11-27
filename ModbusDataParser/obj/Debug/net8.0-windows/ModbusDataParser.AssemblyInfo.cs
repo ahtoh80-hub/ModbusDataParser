@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ModbusDataParser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ac800871c8fa18bb95ad2ed38bced6112310fdc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdac776dcfe522ba171dee1d14e81887b212d142")]
 [assembly: System.Reflection.AssemblyProductAttribute("ModbusDataParser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ModbusDataParser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
